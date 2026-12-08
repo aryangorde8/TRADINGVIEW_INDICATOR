@@ -123,8 +123,8 @@ tested** (the performance numbers).
 ### Reproducible-from-repo vs. asserted-only (decisive for the resume)
 | Reported number | Status |
 |---|---|
-| PF 3.53 / 3.77 (39-name universes) | **Committed** — `results/backtests/*_pooled.csv` + `*_audit.txt`; reproduces byte-for-byte from the pinned `data_cache/` (verified); survivorship-biased; OOS trips concentrated/decaying-edge fragility warnings |
-| PF 6.29 (Nifty 500), 2.44 (US) | Same — real script (`replicate_stage2_universe.py`), **no committed output** |
+| PF 3.53 / 3.77 (39-name universes) | **Withdrawn** — rupee-pooled across 39 independently compounding accounts (`results/README.md` §0). Replaced by percent-space **PF 6.43 / 5.12**, committed in `results/backtests/stage2_percent_audit.txt` and reproducible from the committed trade CSVs (`percent_audit.py`); survivorship-biased |
+| PF 6.29 (Nifty 500), 2.44 (US) | Real script (`replicate_stage2_universe.py`), **no committed output**, and rupee-pooled like the withdrawn 39-name figures |
 | 23.8% CAGR / 23% maxDD (portfolio) | **Committed** — `results/backtests/stage2_portfolio_snapshot.txt` (2026-07-09 run: 23.9%/23.6% modern; 25.3% full) |
 | Eval two-pass (committed: P 0.87 / R 0.71) | **Committed** — `fallacy-auditor/results/eval_report_snapshot.json`; regenerable with Ollama (`pytest -m eval -s`), runs vary a few points |
 | 44 examples, 83 tests, 5 fallacies | **Fully committed and verifiable** in the repo right now |

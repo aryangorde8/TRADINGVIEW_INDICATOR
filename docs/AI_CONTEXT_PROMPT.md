@@ -34,19 +34,24 @@ system**, mechanised:
 - Equal ~10% position slots, max ~10 concurrent, max 3 per sector.
 - Cash sits in liquid funds (~6%) when nothing qualifies.
 
-Measured results (all with 0.25%/side costs, ~29 years of weekly data,
-survivorship-caveated because I test today's index members backwards):
-- 39 NSE large caps, two universes: pooled profit factor 3.53 / 3.77 —
-  PASSED its pre-registered bar (PF >= 1.5, CI > 1, survives top-3 removal).
-- Full Nifty 500 (441 names, 5,048 trades): pooled PF 6.29 (upper bound),
-  breadth 87% of names profitable.
-- 64 US large caps incl. 9 famous long-term duds (BA, INTC, PYPL, WBA...):
-  PF 2.44 (CI 1.97-3.06), 98% breadth — the edge travels internationally.
-- Portfolio sim (10 slots, 39 names): full-period 25.2% CAGR (₹10L→₹95cr/
-  29y), modern era (2013+) 23.8% at 23% max drawdown. HONEST PLANNING FLOOR
-  after stripping the 1-2 moonshot stocks that carry the tail: ~15-16% CAGR,
-  25-35% drawdowns, 3-4 losing years per decade.
-- Holding periods: winners median 266 days (29% held >1yr → LTCG treatment),
+Measured results (all with 0.25%/side costs, weekly data 1996-2026,
+survivorship-caveated because I test today's index members backwards).
+Per-trade figures are in percent space: an audit found the simulator resets
+equity for every name, so the earlier rupee-pooled figures were withdrawn
+(`results/README.md` §0).
+- 39 NSE large caps, two universes (19 + 20 names, same years): profit
+  factor 6.43 / 5.12 (bootstrap CI 4.28-9.66 / 3.51-7.55) — PASSED its
+  pre-registered bar (PF >= 1.5, CI > 1, survives top-3 removal). The median
+  trade is about 0% (+0.3% / -1.0%); PF decays 37-44% from the first half of
+  trades to the second.
+- Wider runs (full Nifty 500: PF 6.29, 87% of names profitable; 64 US large
+  caps: PF 2.44, 98% breadth) are rupee-pooled and their outputs were never
+  committed — withdrawn, do not cite.
+- Portfolio sim (10 slots, 39 names, 1996-2026, 30.5 years): 25.3% CAGR at
+  38.3% max drawdown; complete years 2013-2025 26.6%, or 19.7% without 2020
+  (+147% that year). A planning floor of ~15-16% CAGR is an estimate, not a
+  committed figure.
+- Holding periods: winners median 280 days (28% held >1yr → LTCG treatment),
   losers median 84 days. The asymmetry (cut losers fast, ride winners for
   ~a year, monsters for years) IS the edge.
 

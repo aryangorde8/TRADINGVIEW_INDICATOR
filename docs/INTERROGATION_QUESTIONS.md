@@ -37,7 +37,7 @@ I'd check X" is a valid answer and scores higher than a confident guess.
 
 ## B. Backtest methodology (where interviewers smell blood)
 
-8. Universe 2 is labeled "out-of-sample" (PF 3.77). Defend the label —
+8. Universe 2 is labeled "out-of-sample" (percent-space PF 5.12). Defend the label —
    both 39-name universes are large-cap NSE *survivors chosen today*. What
    does the R1/OOS split actually control for, and what does it not touch?
 9. Your PF confidence intervals come from bootstrap. Bootstrap over what —
@@ -45,7 +45,7 @@ I'd check X" is a valid answer and scores higher than a confident guess.
    silently assume away, and why does it matter for a trend system where
    trades cluster in bull phases?
 10. The luck-concentration check recomputes PF without top winners. Your
-    committed universe-1 audit: what happens to PF 3.53 when the top trades
+    committed percent audit: what happens to U1's PF 6.43 when the top trades
     come out, and why is that the single most honest number in the repo?
 11. The portfolio sim fills at **weekly close** on a signal computed from
     that same weekly close, with **alphabetical priority** for contested
@@ -89,7 +89,7 @@ I'd check X" is a valid answer and scores higher than a confident guess.
 22. Your journal applies costs per trade (`tools/journal.py:36-40`) and
     audits live PF against the backtest PF. What divergence threshold makes
     you stop trading the system, and where is that number written down?
-23. 200+ live NSE trades: what's your live PF, how does it compare to 3.53,
+23. 200+ live NSE trades: what's your live PF, how does it compare to 6.43,
     and what explains the gap in whichever direction it runs?
 24. Weekly signals mean acting Monday open after Friday close. What's the
     realistic slippage between Friday's theoretical close fill and your

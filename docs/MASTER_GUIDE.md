@@ -17,7 +17,7 @@ Money flows through four layers, in this order — never skip a layer:
 |---|---|---|
 | **0. Emergency reserve** | ~6 months of expenses in a fixed deposit, untouchable | So no life event ever forces selling mid-drawdown — the one failure no backtest can price |
 | **1. Core (buy & hold)** | Recurring contributions into Nifty 50 + Nifty Next 50 index funds | The no-skill compounding floor (~12-13% historical); Next 50 is the nursery of future giants (~2-3% more, deeper drawdowns) |
-| **2. Satellite (the edge)** | The Stage-2 weekly trend system across the Nifty 500 | The measured edge: floor ~15-16% CAGR, ceiling ~24% in moonshot decades |
+| **2. Satellite (the edge)** | The Stage-2 weekly trend system across the Nifty 500 | The edge (planning estimate, see 1.5): floor ~15-16% CAGR, ceiling ~24% in moonshot decades |
 | **3. Strategy cash** | Idle satellite capital in liquid/overnight funds (~6-6.5%, T+1) | Dry powder for recovery breakouts; adds ~1.5-2.5%/yr vs idle cash |
 
 **Never:** F&O (measured: worse than a savings account — see 1.6), leverage or
@@ -69,12 +69,12 @@ single trades of +742% to +1,086% in the midcap tests).
 
 | Test | Result |
 |---|---|
-| 39 NSE large caps, 2 universes | pooled PF 3.53 / 3.77 — passed its pre-registered bar |
-| Full Nifty 500 (441 names, 5,048 trades) | pooled PF 6.29 (upper bound), **breadth 87% of names profitable** |
-| 64 US large caps incl. 9 famous duds | PF 2.44 (CI 1.97-3.06), **98% breadth** — the edge travels |
-| Portfolio (10 slots, 39 names) | committed snapshot (2026-07-09): full 25.3% CAGR (₹10L→₹96cr/29y); modern 23.9% at 23.6% maxDD — `results/backtests/stage2_portfolio_snapshot.txt` |
-| Ex-moonshot floor (honest planning number) | **~15-16% CAGR, maxDD ~25-35%, 3-4 losing years per decade** |
-| Holding periods | winners median 266d (29% >1yr → LTCG), losers median 84d |
+| 39 NSE large caps, 2 universes | percent-space PF **6.43 / 5.12** (bootstrap 95% CI 4.28-9.66 / 3.51-7.55) — passed its pre-registered bar. The earlier rupee figures (3.53 / 3.77) are **withdrawn**: see `results/README.md` §0-1 |
+| Full Nifty 500 (441 names, 5,048 trades) | **Withdrawn — do not cite.** Reported PF 6.29 and 87% of names profitable, but the output was never committed and the PF is rupee-pooled, with the same per-name equity reset |
+| 64 US large caps incl. 9 famous duds | **Withdrawn — do not cite.** Reported PF 2.44 (CI 1.97-3.06) and 98% breadth; same two problems |
+| Portfolio (10 slots, 39 names) | committed snapshot, 1996-01-05 → 2026-07-10 (**30.5 years**): 25.3% CAGR (964×), maxDD 38.3%; complete years 2013-2025 26.6%, **19.7% excluding 2020** — `results/backtests/stage2_portfolio_snapshot.txt` |
+| Ex-moonshot floor (planning number) | ~15-16% CAGR, maxDD ~25-35%, 3-4 losing years per decade — **an estimate, not from a committed artifact**; the nearest committed figure is the 19.7% above |
+| Holding periods | winners median 280d (28% >1yr → LTCG), losers median 84d — pooled U1+U2 trades in `results/backtests/*_pooled.csv` |
 
 **Wealth math (normalised — multiples, not amounts):**
 

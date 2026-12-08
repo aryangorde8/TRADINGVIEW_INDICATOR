@@ -218,7 +218,7 @@ were. Audit percentage returns when you can.
 ## Tests and eval
 
 ```bash
-pytest                                     # 66 deterministic tests, no network, free
+pytest                                     # 82 deterministic tests, no network, free (83 collected; the live eval is opt-in)
 pytest -m eval -s                          # live P/R on the local Ollama model (free)
 FALLACY_AUDITOR_EVAL_VERIFY=1 pytest -m eval -s      # also score the two-pass pipeline
 FALLACY_AUDITOR_EVAL_ENGINE=fable pytest -m eval -s  # paid engines, if configured

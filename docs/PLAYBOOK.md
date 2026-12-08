@@ -136,7 +136,7 @@ All in `src/`, all long-only NSE cash equity, all lint-clean:
 
 | File | Chart timeframe | Status | What it is |
 |---|---|---|---|
-| `stock_stage2_trend_weekly.pine` | **1W** | **CHAMPION** — passed its pre-registered bar (pooled PF 3.53 / 3.77 both universes) | Weinstein Stage-2 trend rider; holds winners for months-years; the core engine and the monster-catcher |
+| `stock_stage2_trend_weekly.pine` | **1W** | **CHAMPION** — passed its pre-registered bar on both universes (percent-space PF 6.43 / 5.12; the earlier rupee 3.53 / 3.77 are withdrawn — `results/README.md`) | Weinstein Stage-2 trend rider; holds winners for months-years; the core engine and the monster-catcher |
 | `stock_swing_ribbon_pullback.pine` | 1D | validated earlier (11/15 names; replication OOS PF 1.39) | Buys pullbacks to EMA20 inside an uptrend; fixed 2R |
 | `stock_swing_dual_edge.pine` | 1D | assembled from tested parts | Ribbon pullback + 52wk breakout in one script (they share only 11% of trades) |
 | `stock_swing_52wk_breakout.pine` | 1D | real edge, missed its PF≥1.5 bar (OOS 1.41) | Kept as research; superseded by the weekly Stage-2 version |
